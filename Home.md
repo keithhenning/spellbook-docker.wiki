@@ -19,7 +19,7 @@ The AI assistant integrates large language models such as Llama 2 and Mixtral fo
 - **Content Regeneration and Editing:** Allows for regenerating or editing conversation turns to correct the dialogue or adjust the flow as needed.
 - **Shortcut and Pinning Functions:** Enables quick access to chat abilities or language models via shortcuts and allows for function or skill pinning for efficient future routing.
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/890a1b3e-6ca5-47ce-9296-a5e708389f54)
+![image](https://github.com/keithhenning/spellbook-docker/assets/890a1b3e-6ca5-47ce-9296-a5e708389f54)
 
 ## Digital Allies
 
